@@ -1,0 +1,83 @@
+<!DOCTYPE html><html lang="en">
+<head>
+    <title>Tracky for Habits</title>
+     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <link rel="stylesheet" href="style.css">
+</head>    
+<body>
+    <div class="app">
+        <header class="app-header">
+    <h1>Habit Tracker</h1>
+    <p>Build consistency one day at a time.</p>
+</header>
+
+    <section class="habit-input-section">
+      <label for="habitInput">New Habit</label>
+        <input 
+        type="text"
+        id="habitInput"
+        placeholder="Enter a new habit..."
+    >
+
+    <button id="addHabitBtn">
+        Add Habit
+    </button>
+    </section>
+
+    <section class="week-controls">
+        <button id="prevWeekBtn">
+        ← Previous
+    </button>
+
+    <h2 id="currentWeek">
+        May 18 - May 24
+    </h2>
+
+    <button id="nextWeekBtn">
+        Next →
+    </button>
+    </section>
+
+    <main class="tracker-container">
+        <div class="tracker-grid">
+
+    <div class="grid-header">Habit</div>
+    <div class="grid-header">Mon</div>
+    <div class="grid-header">Tue</div>
+    <div class="grid-header">Wed</div>
+    <div class="grid-header">Thu</div>
+    <div class="grid-header">Fri</div>
+    <div class="grid-header">Sat</div>
+    <div class="grid-header">Sun</div>
+    <div class="grid-header">Streak</div>
+<div class="habit-name">
+    Read 30 min
+</div>
+
+<div class="day-cell">✔</div>
+<div class="day-cell">✔</div>
+<div class="day-cell"></div>
+<div class="day-cell">✔</div>
+<div class="day-cell"></div>
+<div class="day-cell"></div>
+<div class="day-cell">✔</div>
+
+<div class="streak-count">
+    3 🔥
+</div>
+</div>
+    </main>
+
+    <section class="empty-state">
+        
+    <h3>No habits yet</h3>
+
+    <p>
+        Add your first habit to start building consistency.
+    </p>
+    </section>
+    </div>
+    <script src="script.js"></script>
+    </body>
+</html>
